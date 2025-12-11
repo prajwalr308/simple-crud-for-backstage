@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: simple-crud-app
+  description: A simple CRUD app for testing Backstage
+  links:
+    - url: https://github.com/prajwalr308/simple-crud-for-backstage
+      title: Source Code
+  annotations:
+    # This tells Backstage where to look for GitHub insights
+    github.com/project-slug: prajwalr308/simple-crud-for-backstage
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:guest
